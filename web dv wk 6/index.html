@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Web Pages with JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <header class="header">
+            <h1>🧠 Interactive Web Pages</h1>
+            <p>Bringing Your Web Pages to Life with JavaScript</p>
+            
+            <!-- Dark Mode Toggle -->
+            <div class="theme-toggle">
+                <button id="themeToggle" class="toggle-btn" aria-label="Toggle dark mode">
+                    <span class="toggle-icon">🌙</span>
+                </button>
+            </div>
+        </header>
+
+        <!-- Part 1: Event Handling Demonstrations -->
+        <section class="section" id="event-handling">
+            <h2>🎉 Part 1: JavaScript Event Handling</h2>
+            
+            <!-- Click Events -->
+            <div class="demo-card">
+                <h3>Click Events</h3>
+                <div class="button-group">
+                    <button id="clickButton" class="interactive-btn">Click Me!</button>
+                    <button id="counterButton" class="interactive-btn">Counter: <span id="counterValue">0</span></button>
+                    <button id="colorButton" class="interactive-btn">Change My Color</button>
+                </div>
+                <div id="clickMessage" class="message-display"></div>
+            </div>
+
+            <!-- Mouse Events -->
+            <div class="demo-card">
+                <h3>Mouse Events</h3>
+                <div class="mouse-demo-area" id="mouseArea">
+                    <p>Hover over me, move your mouse, and click!</p>
+                    <div class="mouse-tracker">
+                        <span id="mousePosition">Mouse: (0, 0)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Keyboard Events -->
+            <div class="demo-card">
+                <h3>Keyboard Events</h3>
+                <input type="text" id="keyboardInput" placeholder="Type something here..." class="demo-input">
+                <div class="keyboard-info">
+                    <p>Key pressed: <span id="keyPressed">None</span></p>
+                    <p>Character count: <span id="charCount">0</span></p>
+                    <p>Word count: <span id="wordCount">0</span></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Part 2: Interactive Elements -->
+        <section class="section" id="interactive-elements">
+            <h2>🎮 Part 2: Interactive Elements</h2>
+
+            <!-- Tabbed Interface -->
+            <div class="demo-card">
+                <h3>Tabbed Interface</h3>
+                <div class="tab-container">
+                    <div class="tab-buttons">
+                        <button class="tab-btn active" data-tab="tab1">About</button>
+                        <button class="tab-btn" data-tab="tab2">Services</button>
+                        <button class="tab-btn" data-tab="tab3">Contact</button>
+                    </div>
+                    <div class="tab-content">
+                        <div class="tab-panel active" id="tab1">
+                            <h4>About Us</h4>
+                            <p>We create amazing interactive web experiences using modern JavaScript techniques. Our focus is on user experience and clean, maintainable code.</p>
+                        </div>
+                        <div class="tab-panel" id="tab2">
+                            <h4>Our Services</h4>
+                            <ul>
+                                <li>Interactive Web Development</li>
+                                <li>JavaScript Training</li>
+                                <li>UI/UX Design</li>
+                                <li>Performance Optimization</li>
+                            </ul>
+                        </div>
+                        <div class="tab-panel" id="tab3">
+                            <h4>Contact Information</h4>
+                            <p>Email: hello@interactive-web.com</p>
+                            <p>Phone: (555) 123-4567</p>
+                            <p>Address: 123 Web Street, Internet City</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Collapsible FAQ -->
+            <div class="demo-card">
+                <h3>Collapsible FAQ</h3>
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <button class="faq-question" data-faq="faq1">
+                            What is JavaScript? <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer" id="faq1">
+                            <p>JavaScript is a programming language that enables interactive web pages and is an essential part of web applications alongside HTML and CSS.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" data-faq="faq2">
+                            How do event listeners work? <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer" id="faq2">
+                            <p>Event listeners are functions that wait for specific events (like clicks or key presses) and execute code when those events occur.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" data-faq="faq3">
+                            What is DOM manipulation? <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer" id="faq3">
+                            <p>DOM manipulation is the process of changing the content, structure, or style of a webpage dynamically using JavaScript.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Image Slider -->
+            <div class="demo-card">
+                <h3>Image Slider</h3>
+                <div class="slider-container">
+                    <div class="slider">
+                        <div class="slide active" style="background: linear-gradient(45deg, #ff6b6b, #ffa726);">
+                            <h4>Slide 1</h4>
+                            <p>Beautiful gradient backgrounds</p>
+                        </div>
+                        <div class="slide" style="background: linear-gradient(45deg, #4ecdc4, #45b7d1);">
+                            <h4>Slide 2</h4>
+                            <p>Smooth transitions</p>
+                        </div>
+                        <div class="slide" style="background: linear-gradient(45deg, #96ceb4, #feca57);">
+                            <h4>Slide 3</h4>
+                            <p>Interactive controls</p>
+                        </div>
+                    </div>
+                    <div class="slider-controls">
+                        <button class="slider-btn" id="prevBtn">‹ Previous</button>
+                        <div class="slider-dots">
+                            <span class="dot active" data-slide="0"></span>
+                            <span class="dot" data-slide="1"></span>
+                            <span class="dot" data-slide="2"></span>
+                        </div>
+                        <button class="slider-btn" id="nextBtn">Next ›</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive Game -->
+            <div class="demo-card">
+                <h3>Mini Game: Guess the Number</h3>
+                <div class="game-container">
+                    <p>I'm thinking of a number between 1 and 100. Can you guess it?</p>
+                    <div class="game-input-group">
+                        <input type="number" id="guessInput" min="1" max="100" placeholder="Enter your guess">
+                        <button id="submitGuess" class="game-btn">Guess!</button>
+                    </div>
+                    <div id="gameMessage" class="game-message"></div>
+                    <div class="game-stats">
+                        <span>Attempts: <span id="attempts">0</span></span>
+                        <button id="resetGame" class="reset-btn">New Game</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Part 3: Form Validation -->
+        <section class="section" id="form-validation">
+            <h2>📋✅ Part 3: Form Validation</h2>
+            
+            <div class="demo-card">
+                <h3>User Registration Form</h3>
+                <form id="registrationForm" class="validation-form" novalidate>
+                    <!-- Full Name -->
+                    <div class="form-group">
+                        <label for="fullName">Full Name *</label>
+                        <input type="text" id="fullName" name="fullName" required>
+                        <div class="error-message" id="fullNameError"></div>
+                        <div class="success-message" id="fullNameSuccess"></div>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                        <div class="error-message" id="emailError"></div>
+                        <div class="success-message" id="emailSuccess"></div>
+                    </div>
+
+                    <!-- Phone Number -->
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567" required>
+                        <div class="error-message" id="phoneError"></div>
+                        <div class="success-message" id="phoneSuccess"></div>
+                    </div>
+
+                    <!-- Password -->
+                    <div class="form-group">
+                        <label for="password">Password *</label>
+                        <input type="password" id="password" name="password" required>
+                        <div class="password-strength" id="passwordStrength"></div>
+                        <div class="error-message" id="passwordError"></div>
+                        <div class="success-message" id="passwordSuccess"></div>
+                    </div>
+
+                    <!-- Confirm Password -->
+                    <div class="form-group">
+                        <label for="confirmPassword">Confirm Password *</label>
+                        <input type="password" id="confirmPassword" name="confirmPassword" required>
+                        <div class="error-message" id="confirmPasswordError"></div>
+                        <div class="success-message" id="confirmPasswordSuccess"></div>
+                    </div>
+
+                    <!-- Date of Birth -->
+                    <div class="form-group">
+                        <label for="birthDate">Date of Birth *</label>
+                        <input type="date" id="birthDate" name="birthDate" required>
+                        <div class="error-message" id="birthDateError"></div>
+                        <div class="success-message" id="birthDateSuccess"></div>
+                    </div>
+
+                    <!-- Country -->
+                    <div class="form-group">
+                        <label for="country">Country *</label>
+                        <select id="country" name="country" required>
+                            <option value="">Select a country</option>
+                            <option value="us">United States</option>
+                            <option value="ca">Canada</option>
+                            <option value="uk">United Kingdom</option>
+                            <option value="au">Australia</option>
+                            <option value="de">Germany</option>
+                            <option value="fr">France</option>
+                            <option value="jp">Japan</option>
+                            <option value="other">Other</option>
+                        </select>
+                        <div class="error-message" id="countryError"></div>
+                        <div class="success-message" id="countrySuccess"></div>
+                    </div>
+
+                    <!-- Terms and Conditions -->
+                    <div class="form-group checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="terms" name="terms" required>
+                            <span class="checkmark"></span>
+                            I agree to the <a href="#" onclick="showTerms(event)">Terms and Conditions</a> *
+                        </label>
+                        <div class="error-message" id="termsError"></div>
+                    </div>
+
+                    <!-- Newsletter Subscription -->
+                    <div class="form-group checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="newsletter" name="newsletter">
+                            <span class="checkmark"></span>
+                            Subscribe to our newsletter for updates
+                        </label>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <div class="form-group">
+                        <button type="submit" class="submit-btn">Create Account</button>
+                        <button type="reset" class="reset-btn">Clear Form</button>
+                    </div>
+
+                    <!-- Form Status -->
+                    <div id="formStatus" class="form-status"></div>
+                </form>
+            </div>
+
+            <!-- Real-time Validation Demo -->
+            <div class="demo-card">
+                <h3>Real-time Validation Demo</h3>
+                <div class="validation-demo">
+                    <div class="form-group">
+                        <label for="usernameCheck">Username Availability</label>
+                        <input type="text" id="usernameCheck" placeholder="Check username availability">
+                        <div class="validation-status" id="usernameStatus"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="emailCheck">Email Format Checker</label>
+                        <input type="email" id="emailCheck" placeholder="Enter email to validate format">
+                        <div class="validation-status" id="emailStatus"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2024 Interactive Web Pages Project. Built with vanilla JavaScript.</p>
+            <p>Open DevTools to see detailed console output!</p>
+        </footer>
+    </div>
+
+    <!-- Modal for Terms and Conditions -->
+    <div id="termsModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeTerms()">&times;</span>
+            <h3>Terms and Conditions</h3>
+            <div class="modal-body">
+                <p>This is a demo terms and conditions modal. In a real application, this would contain your actual terms and conditions.</p>
+                <p>Key points might include:</p>
+                <ul>
+                    <li>User responsibilities</li>
+                    <li>Privacy policy</li>
+                    <li>Data usage terms</li>
+                    <li>Service limitations</li>
+                </ul>
+                <p>By checking the agreement box, you acknowledge that you have read and accept these terms.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
